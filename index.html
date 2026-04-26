@@ -1,0 +1,1055 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="مدرسة صناع الغد للتكنولوجيا التطبيقية - تخصص Landscape - بالشراكة مع TMG طلعت مصطفى">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>مدرسة صناع الغد للتكنولوجيا التطبيقية | تخصص Landscape</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════
+   THEME SYSTEM — 5 THEMES
+═══════════════════════════════════════ */
+:root {
+  --bg1:#050e07; --bg2:#0a1a0d; --bg3:#0f2614;
+  --tx1:#ffffff; --tx2:rgba(255,255,255,0.72); --tx3:rgba(255,255,255,0.38);
+  --bd:rgba(255,255,255,0.07); --bd2:rgba(255,255,255,0.12);
+  --ac1:#00a86b; --ac2:#00d084; --ac3:#006847;
+  --gold:#c8a84b; --gold2:#f0c96e;
+  --glow:rgba(0,168,107,0.35); --glow2:rgba(200,168,75,0.2);
+  --card:rgba(255,255,255,0.025);
+  --g1:#00a86b; --g2:#00d084; --g3:#006847;
+}
+[data-theme="ocean"] {
+  --bg1:#020c18; --bg2:#041628; --bg3:#061e35;
+  --tx1:#e8f4ff; --tx2:rgba(220,240,255,0.72); --tx3:rgba(180,210,255,0.38);
+  --bd:rgba(100,180,255,0.1); --bd2:rgba(100,180,255,0.18);
+  --ac1:#0ea5e9; --ac2:#38bdf8; --ac3:#0369a1;
+  --gold:#f59e0b; --gold2:#fbbf24;
+  --glow:rgba(14,165,233,0.35); --glow2:rgba(245,158,11,0.2);
+  --card:rgba(14,165,233,0.04);
+  --g1:#0ea5e9; --g2:#38bdf8; --g3:#0369a1;
+}
+[data-theme="royal"] {
+  --bg1:#0d0718; --bg2:#130a25; --bg3:#1a0d32;
+  --tx1:#f5f0ff; --tx2:rgba(230,215,255,0.72); --tx3:rgba(180,150,255,0.38);
+  --bd:rgba(160,100,255,0.1); --bd2:rgba(160,100,255,0.18);
+  --ac1:#8b5cf6; --ac2:#a78bfa; --ac3:#6d28d9;
+  --gold:#f59e0b; --gold2:#fbbf24;
+  --glow:rgba(139,92,246,0.38); --glow2:rgba(245,158,11,0.2);
+  --card:rgba(139,92,246,0.04);
+  --g1:#8b5cf6; --g2:#a78bfa; --g3:#6d28d9;
+}
+[data-theme="fire"] {
+  --bg1:#120500; --bg2:#1e0800; --bg3:#2a0c00;
+  --tx1:#fff5f0; --tx2:rgba(255,230,210,0.72); --tx3:rgba(255,180,120,0.38);
+  --bd:rgba(255,100,50,0.1); --bd2:rgba(255,100,50,0.18);
+  --ac1:#f97316; --ac2:#fb923c; --ac3:#c2410c;
+  --gold:#eab308; --gold2:#facc15;
+  --glow:rgba(249,115,22,0.38); --glow2:rgba(234,179,8,0.2);
+  --card:rgba(249,115,22,0.04);
+  --g1:#f97316; --g2:#fb923c; --g3:#c2410c;
+}
+[data-theme="neon"] {
+  --bg1:#000000; --bg2:#050505; --bg3:#080808;
+  --tx1:#ffffff; --tx2:rgba(255,255,255,0.72); --tx3:rgba(255,255,255,0.32);
+  --bd:rgba(57,255,20,0.12); --bd2:rgba(57,255,20,0.22);
+  --ac1:#39ff14; --ac2:#80ff50; --ac3:#1a8c00;
+  --gold:#ff00ff; --gold2:#ff66ff;
+  --glow:rgba(57,255,20,0.4); --glow2:rgba(255,0,255,0.2);
+  --card:rgba(57,255,20,0.03);
+  --g1:#39ff14; --g2:#80ff50; --g3:#00ffcc;
+}
+
+/* ═══════════════════════════════════════
+   BASE RESET
+═══════════════════════════════════════ */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:"Cairo","Tajawal",sans-serif;background:var(--bg1);color:var(--tx1);overflow-x:hidden;transition:background .5s,color .5s;}
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:var(--bg2);}
+::-webkit-scrollbar-thumb{background:var(--ac1);border-radius:10px;}
+
+/* ═══════════════════════════════════════
+   GRADIENT TEXT
+═══════════════════════════════════════ */
+.gt{background:linear-gradient(135deg,var(--g1),var(--g2),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.golt{background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.gt-bright{background:linear-gradient(90deg,var(--g2),var(--gold2),var(--g2));background-size:200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 3s linear infinite;}
+
+/* ═══════════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════════ */
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}};
+@keyframes marq{0%{transform:translateX(0)}100%{transform:translateX(-50%)}};
+@keyframes pulse-r{0%{transform:scale(.8);opacity:.9}100%{transform:scale(2.2);opacity:0}};
+@keyframes rot{from{transform:rotate(0)}to{transform:rotate(360deg)}};
+@keyframes shimmer{0%{background-position:200%}100%{background-position:-200%}};
+@keyframes fiu{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}};
+@keyframes scanline{0%{top:-5%}100%{top:105%}};
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}};
+@keyframes glow-pulse{0%,100%{box-shadow:0 0 20px var(--glow)}50%{box-shadow:0 0 45px var(--glow),0 0 80px var(--glow)}};
+
+.float{animation:float 5s ease-in-out infinite;}
+
+/* ═══════════════════════════════════════
+   REVEAL ON SCROLL
+═══════════════════════════════════════ */
+.rv{opacity:0;transform:translateY(32px);transition:all .8s cubic-bezier(.4,0,.2,1);}
+.rv.fl{transform:translateX(-32px);}
+.rv.fr{transform:translateX(32px);}
+.rv.fs{transform:scale(.9);}
+.rv.on{opacity:1;transform:translate(0) scale(1);}
+
+/* ═══════════════════════════════════════
+   THEME SWITCHER
+═══════════════════════════════════════ */
+#theme-bar{
+  position:fixed;top:50%;right:0;transform:translateY(-50%);
+  z-index:200;display:flex;flex-direction:column;gap:6px;
+  padding:10px 6px;background:rgba(0,0,0,0.55);
+  backdrop-filter:blur(16px);border-radius:16px 0 0 16px;
+  border:1px solid var(--bd2);border-right:none;
+  transition:background .4s,border .4s;
+}
+.tbtn{
+  width:32px;height:32px;border-radius:10px;border:2px solid transparent;
+  cursor:pointer;transition:all .3s;position:relative;outline:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;background:transparent;
+}
+.tbtn:hover{transform:scale(1.15);}
+.tbtn.active{border-color:rgba(255,255,255,.5);box-shadow:0 0 14px var(--glow);}
+.tbtn-forest{background:linear-gradient(135deg,#006847,#00d084);}
+.tbtn-ocean{background:linear-gradient(135deg,#0369a1,#38bdf8);}
+.tbtn-royal{background:linear-gradient(135deg,#6d28d9,#a78bfa);}
+.tbtn-fire{background:linear-gradient(135deg,#c2410c,#fb923c);}
+.tbtn-neon{background:linear-gradient(135deg,#000,#39ff14);border-color:rgba(57,255,20,.3)!important;}
+.theme-lbl{
+  position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);
+  background:rgba(0,0,0,.8);color:#fff;font-size:11px;font-weight:700;
+  padding:4px 10px;border-radius:8px;white-space:nowrap;
+  opacity:0;pointer-events:none;transition:opacity .2s;
+  font-family:Cairo,sans-serif;
+}
+.tbtn:hover .theme-lbl{opacity:1;}
+
+/* ═══════════════════════════════════════
+   NAV
+═══════════════════════════════════════ */
+#nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:0 5%;height:72px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:all .4s;
+}
+#nav.sc{
+  background:rgba(0,0,0,.88);backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--bd2);height:60px;
+}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.lmark{
+  width:44px;height:44px;background:linear-gradient(135deg,var(--g3),var(--g1));
+  border-radius:13px;display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:13px;color:#fff;
+  box-shadow:0 0 22px var(--glow);transition:box-shadow .4s;
+  position:relative;
+}
+.lmark::after{content:'';position:absolute;inset:-2px;border-radius:15px;background:linear-gradient(135deg,var(--g1),var(--gold));opacity:.4;z-index:-1;}
+.lt1{font-weight:800;font-size:13px;color:var(--tx1);transition:color .4s;}
+.lt2{font-size:11px;color:var(--tx3);transition:color .4s;}
+.nlinks{display:flex;gap:26px;}
+.nlinks a{font-size:13px;font-weight:600;color:var(--tx2);text-decoration:none;transition:color .3s;position:relative;}
+.nlinks a::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:2px;background:var(--ac2);transform:scaleX(0);transition:transform .3s;border-radius:2px;}
+.nlinks a:hover{color:var(--tx1);}
+.nlinks a:hover::after{transform:scaleX(1);}
+.ncta{
+  background:linear-gradient(135deg,var(--g3),var(--g1));
+  border:none;color:#fff;padding:10px 22px;border-radius:100px;
+  font-family:Cairo,sans-serif;font-weight:700;font-size:13px;
+  cursor:pointer;transition:all .3s;text-decoration:none;
+  box-shadow:0 4px 18px var(--glow);
+}
+.ncta:hover{transform:translateY(-2px);box-shadow:0 10px 30px var(--glow);}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;border:none;background:none;padding:4px;}
+.ham span{width:24px;height:2px;background:var(--tx1);border-radius:2px;transition:all .3s;display:block;}
+#mnav{
+  position:fixed;inset:0;z-index:90;background:var(--bg2);
+  transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);
+  display:flex;flex-direction:column;padding:88px 32px 40px;gap:2px;
+}
+#mnav.open{transform:translateX(0);}
+#mnav a{font-size:19px;font-weight:700;color:var(--tx2);text-decoration:none;padding:13px 0;border-bottom:1px solid var(--bd);transition:color .3s;}
+#mnav a:hover{color:var(--ac2);}
+
+/* ═══════════════════════════════════════
+   HERO
+═══════════════════════════════════════ */
+#hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;padding:0 5%;}
+.h-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 80% at 62% 50%,rgba(var(--ac1-rgb,0,168,107),.16) 0%,transparent 60%),radial-gradient(ellipse 55% 55% at 10% 85%,rgba(var(--gold-rgb,200,168,75),.07) 0%,transparent 55%);transition:background .5s;}
+.h-grid{position:absolute;inset:0;background-image:linear-gradient(var(--bd) 1px,transparent 1px),linear-gradient(90deg,var(--bd) 1px,transparent 1px);background-size:55px 55px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black,transparent);}
+/* Scan line effect */
+.scanline{position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--ac2),transparent);opacity:.15;animation:scanline 5s linear infinite;pointer-events:none;z-index:1;}
+
+.h-inner{max-width:1280px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding-top:76px;position:relative;z-index:2;}
+.h-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 18px;border-radius:100px;border:1px solid rgba(var(--ac1-rgb,0,168,107),.3);background:rgba(var(--ac1-rgb,0,168,107),.08);font-size:11px;font-weight:800;color:var(--ac2);margin-bottom:20px;animation:fiu .8s ease both;letter-spacing:.5px;transition:all .4s;}
+.h-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--ac2);position:relative;}
+.h-badge .dot::after{content:'';position:absolute;inset:-3px;border-radius:50%;background:var(--ac2);animation:pulse-r 1.6s infinite;}
+
+.h-eyebrow{font-size:clamp(11px,1.2vw,13px);font-weight:800;letter-spacing:4px;text-transform:uppercase;color:var(--ac1);margin-bottom:10px;animation:fiu .8s ease .08s both;}
+.h-title{font-size:clamp(36px,5.5vw,68px);font-weight:900;line-height:.98;letter-spacing:-1.5px;margin-bottom:16px;animation:fiu .8s ease .15s both;}
+.h-sub{font-size:16px;font-weight:700;color:var(--gold2);margin-bottom:12px;animation:fiu .8s ease .22s both;}
+.h-desc{font-size:15px;line-height:1.88;color:var(--tx2);max-width:475px;margin-bottom:30px;animation:fiu .8s ease .3s both;}
+
+.h-btns{display:flex;gap:12px;flex-wrap:wrap;animation:fiu .8s ease .38s both;}
+.btn-p{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;background:linear-gradient(135deg,var(--g3),var(--g1));color:#fff;text-decoration:none;border-radius:100px;font-weight:800;font-size:14px;font-family:Cairo,sans-serif;transition:all .3s;box-shadow:0 8px 26px var(--glow);position:relative;overflow:hidden;}
+.btn-p::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.15),transparent);opacity:0;transition:opacity .3s;}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 16px 40px var(--glow);}
+.btn-p:hover::after{opacity:1;}
+.btn-o{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border:2px solid var(--bd2);color:var(--tx1);text-decoration:none;border-radius:100px;font-weight:700;font-size:14px;font-family:Cairo,sans-serif;transition:all .3s;background:var(--card);}
+.btn-o:hover{border-color:var(--ac1);color:var(--ac2);background:rgba(var(--ac1-rgb,0,168,107),.08);}
+
+.h-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:38px;animation:fiu .8s ease .46s both;}
+.sbox{padding:14px 10px;border-radius:14px;border:1px solid var(--bd);background:var(--card);text-align:center;transition:all .35s;cursor:default;}
+.sbox:hover{border-color:var(--ac1);background:rgba(var(--ac1-rgb,0,168,107),.08);transform:translateY(-3px);box-shadow:0 10px 30px var(--glow);}
+.snum{font-size:26px;font-weight:900;line-height:1;}
+.slbl{font-size:11px;color:var(--tx3);margin-top:3px;}
+
+/* Hero image frame */
+.h-img-wrap{position:relative;animation:fiu 1s ease .2s both;}
+.h-frame{position:relative;border-radius:22px;overflow:hidden;}
+.h-frame::before{content:'';position:absolute;inset:-2px;z-index:1;border-radius:24px;background:linear-gradient(135deg,var(--g1),var(--gold),var(--g2),var(--g3));background-size:300% 300%;animation:shimmer 4s linear infinite;}
+.h-frame img{width:100%;height:500px;object-fit:cover;border-radius:20px;position:relative;z-index:2;display:block;}
+.h-imgover{position:absolute;bottom:0;left:0;right:0;z-index:3;padding:16px;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,transparent 60%);border-radius:0 0 20px 20px;}
+.h-card{background:rgba(255,255,255,.1);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.15);border-radius:13px;padding:11px 15px;display:flex;align-items:center;gap:11px;}
+.h-card-ic{width:40px;height:40px;background:linear-gradient(135deg,var(--g3),var(--g1));border-radius:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fb{position:absolute;border-radius:13px;padding:9px 13px;font-size:12px;font-weight:800;border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(14px);z-index:4;font-family:Cairo,sans-serif;}
+.fb.tr{top:18px;left:-16px;background:rgba(var(--gold-rgb,200,168,75),.18);border-color:rgba(var(--gold-rgb,200,168,75),.35);color:var(--gold2);}
+.fb.mr{top:50%;right:-20px;transform:translateY(-50%);background:rgba(var(--ac1-rgb,0,168,107),.18);border-color:rgba(var(--ac1-rgb,0,168,107),.35);color:var(--ac2);}
+
+/* ═══════════════════════════════════════
+   MARQUEE
+═══════════════════════════════════════ */
+.mq{border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:var(--card);padding:12px 0;overflow:hidden;}
+.mq-t{display:flex;white-space:nowrap;animation:marq 22s linear infinite;}
+.mq-i{display:inline-flex;align-items:center;gap:10px;padding:0 28px;font-size:13px;font-weight:700;color:var(--tx3);}
+.mq-d{width:5px;height:5px;border-radius:50%;background:var(--ac1);}
+
+/* ═══════════════════════════════════════
+   SECTION BASE
+═══════════════════════════════════════ */
+section{padding:88px 5%;position:relative;}
+.si{max-width:1280px;margin:0 auto;}
+.sbadge{display:inline-block;padding:5px 15px;border-radius:100px;border:1px solid rgba(var(--ac1-rgb,0,168,107),.3);background:rgba(var(--ac1-rgb,0,168,107),.07);font-size:10px;font-weight:800;color:var(--ac2);letter-spacing:3px;text-transform:uppercase;margin-bottom:13px;transition:all .4s;}
+.stitle{font-size:clamp(26px,4vw,50px);font-weight:900;line-height:1.08;letter-spacing:-.5px;color:var(--tx1);transition:color .4s;}
+.sdesc{font-size:15px;color:var(--tx2);line-height:1.8;margin-top:12px;transition:color .4s;}
+
+/* ═══════════════════════════════════════
+   VIDEO SECTION
+═══════════════════════════════════════ */
+#vsec{background:var(--bg1);}
+.vwrap{max-width:920px;margin:0 auto;}
+.vplayer{position:relative;border-radius:22px;overflow:hidden;background:#000;aspect-ratio:16/9;cursor:pointer;box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 50px var(--glow);border:1px solid var(--bd2);transition:box-shadow .4s;}
+.vplayer:hover{box-shadow:0 35px 90px rgba(0,0,0,.7),0 0 70px var(--glow);}
+#vcanvas{width:100%;height:100%;display:block;}
+.v-over{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.06) 50%,transparent 80%);pointer-events:none;}
+.v-cap{position:absolute;bottom:0;left:0;right:0;padding:22px 26px;}
+.v-cap-t{font-size:20px;font-weight:900;margin-bottom:4px;text-shadow:0 2px 12px rgba(0,0,0,.9);}
+.v-cap-s{font-size:13px;color:rgba(255,255,255,.65);text-shadow:0 1px 6px rgba(0,0,0,.8);}
+.v-prog{position:absolute;bottom:0;left:0;right:0;height:3px;background:rgba(255,255,255,.1);}
+.v-pf{height:100%;background:linear-gradient(90deg,var(--g1),var(--g2));width:0%;transition:none;}
+.v-ctr{position:absolute;top:13px;right:13px;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);border-radius:100px;padding:5px 12px;font-size:11px;font-weight:800;border:1px solid rgba(255,255,255,.1);}
+.v-wm{position:absolute;top:13px;left:13px;border-radius:10px;padding:6px 12px;font-size:11px;font-weight:900;background:rgba(var(--ac1-rgb,0,168,107),.75);backdrop-filter:blur(10px);border:1px solid rgba(var(--ac1-rgb,0,168,107),.4);}
+.v-pov{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:66px;height:66px;background:rgba(255,255,255,.14);backdrop-filter:blur(12px);border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid rgba(255,255,255,.28);transition:all .3s;opacity:0;pointer-events:none;}
+.vctrl{display:flex;align-items:center;gap:12px;margin-top:12px;}
+.vbtn{background:linear-gradient(135deg,var(--g3),var(--g1));border:none;color:#fff;width:40px;height:40px;border-radius:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 14px var(--glow);transition:all .3s;}
+.vbtn:hover{transform:translateY(-2px);box-shadow:0 8px 22px var(--glow);}
+.vbtn2{background:var(--card);border:1px solid var(--bd);color:var(--tx2);width:40px;height:40px;border-radius:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;flex-shrink:0;}
+.vbtn2:hover{border-color:var(--ac1);color:var(--ac2);}
+.seek{flex:1;height:4px;background:var(--bd);border-radius:4px;cursor:pointer;position:relative;}
+.sf{height:100%;background:linear-gradient(90deg,var(--g1),var(--g2));width:0%;border-radius:4px;pointer-events:none;}
+.sd{position:absolute;top:50%;transform:translateY(-50%);width:13px;height:13px;background:var(--g2);border-radius:50%;left:0%;margin-left:-6px;pointer-events:none;box-shadow:0 0 8px var(--glow);}
+.vtime{font-size:11px;font-weight:700;color:var(--tx3);flex-shrink:0;min-width:56px;text-align:center;}
+.vthumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-top:12px;}
+.vth{border-radius:8px;overflow:hidden;aspect-ratio:16/9;cursor:pointer;border:2px solid var(--bd);transition:all .3s;opacity:.5;}
+.vth.on{border-color:var(--ac1);opacity:1;box-shadow:0 0 12px var(--glow);}
+.vth img{width:100%;height:100%;object-fit:cover;display:block;}
+
+/* ═══════════════════════════════════════
+   ABOUT
+═══════════════════════════════════════ */
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.a-main{border-radius:18px;overflow:hidden;border:1px solid var(--bd2);box-shadow:0 20px 60px rgba(0,0,0,.4);}
+.a-main img{width:100%;height:380px;object-fit:cover;display:block;transition:transform .6s;}
+.a-main:hover img{transform:scale(1.04);}
+.a-imgs{position:relative;}
+.a-thumb{position:absolute;bottom:-20px;left:-20px;width:185px;border-radius:13px;overflow:hidden;border:3px solid var(--bg2);box-shadow:0 8px 28px rgba(0,0,0,.5);}
+.a-thumb img{width:100%;height:125px;object-fit:cover;display:block;}
+.a-cert{position:absolute;top:16px;right:-16px;background:linear-gradient(135deg,var(--gold),var(--gold2));border-radius:13px;padding:12px 15px;box-shadow:0 8px 26px var(--glow2);display:flex;align-items:center;gap:9px;}
+.a-list{margin-top:22px;display:flex;flex-direction:column;gap:12px;}
+.a-item{display:flex;align-items:flex-start;gap:11px;}
+.a-chk{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--g3),var(--g1));display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;box-shadow:0 3px 10px var(--glow);}
+
+/* ═══════════════════════════════════════
+   FEATURES
+═══════════════════════════════════════ */
+.feat-g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px;}
+.fcard{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px;transition:all .4s;position:relative;overflow:hidden;cursor:default;}
+.fcard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--g1),var(--g2));transform:scaleX(0);transition:transform .4s;transform-origin:right;}
+.fcard:hover{background:rgba(var(--ac1-rgb,0,168,107),.05);border-color:rgba(var(--ac1-rgb,0,168,107),.25);transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,0,0,.3),0 0 30px var(--glow);}
+.fcard:hover::before{transform:scaleX(1);transform-origin:left;}
+.fic{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:17px;transition:all .4s;}
+.fcard:hover .fic{box-shadow:0 6px 20px var(--glow);}
+.ft{font-size:17px;font-weight:800;margin-bottom:8px;color:var(--tx1);}
+.fd{font-size:13px;line-height:1.75;color:var(--tx2);}
+.fn{position:absolute;bottom:12px;left:16px;font-size:48px;font-weight:900;opacity:.04;color:var(--ac2);line-height:1;}
+
+/* ═══════════════════════════════════════
+   STATS
+═══════════════════════════════════════ */
+.stats-g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.stc{text-align:center;padding:32px 16px;border-radius:18px;background:var(--card);border:1px solid var(--bd);transition:all .4s;}
+.stc:hover{border-color:var(--ac1);transform:translateY(-4px);box-shadow:0 14px 40px var(--glow);}
+.big{font-size:44px;font-weight:900;line-height:1;margin-bottom:7px;}
+.lbl{font-size:13px;font-weight:600;color:var(--tx3);}
+
+/* ═══════════════════════════════════════
+   GALLERY
+═══════════════════════════════════════ */
+.gal-g{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:42px;}
+.gi{border-radius:14px;overflow:hidden;position:relative;cursor:pointer;border:1px solid var(--bd);}
+.gi.big{grid-column:span 2;}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease;}
+.gi:hover img{transform:scale(1.08);}
+.g-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.82) 0%,transparent 55%);opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:16px;}
+.gi:hover .g-ov{opacity:1;}
+.g-cap{font-size:13px;font-weight:700;}
+
+/* ═══════════════════════════════════════
+   PROGRAM
+═══════════════════════════════════════ */
+.prog-tl{max-width:850px;margin:48px auto 0;}
+.pi{display:flex;gap:26px;padding-bottom:40px;}
+.pi:last-child{padding-bottom:0;}
+.pleft{display:flex;flex-direction:column;align-items:center;}
+.pnum{width:54px;height:54px;flex-shrink:0;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900;color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.3);}
+.pline{width:2px;flex:1;margin-top:9px;background:linear-gradient(to bottom,var(--ac1),transparent);}
+.pcont{flex:1;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px;transition:all .35s;}
+.pcont:hover{background:rgba(var(--ac1-rgb,0,168,107),.05);border-color:rgba(var(--ac1-rgb,0,168,107),.2);box-shadow:0 10px 30px var(--glow);}
+.ptitle{font-size:20px;font-weight:900;margin-bottom:8px;color:var(--tx1);}
+.pdesc{font-size:13px;line-height:1.82;color:var(--tx2);margin-bottom:13px;}
+.ptags{display:flex;flex-wrap:wrap;gap:7px;}
+.ptag{padding:4px 12px;border-radius:100px;font-size:11px;font-weight:600;background:rgba(var(--ac1-rgb,0,168,107),.08);border:1px solid rgba(var(--ac1-rgb,0,168,107),.2);color:var(--ac2);}
+.extras{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:52px;}
+.ec{text-align:center;padding:20px 13px;border-radius:13px;border:1px solid var(--bd);background:var(--card);transition:all .3s;cursor:default;}
+.ec:hover{border-color:var(--ac1);background:rgba(var(--ac1-rgb,0,168,107),.07);transform:translateY(-3px);box-shadow:0 10px 28px var(--glow);}
+
+/* ═══════════════════════════════════════
+   TMG SECTION
+═══════════════════════════════════════ */
+.tmg-g{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center;}
+.tmg-img{border-radius:18px;overflow:hidden;border:1px solid var(--bd2);box-shadow:0 20px 60px rgba(0,0,0,.5);}
+.tmg-img img{width:100%;height:300px;object-fit:cover;display:block;transition:transform .6s;}
+.tmg-img:hover img{transform:scale(1.04);}
+.tmg-nums{display:flex;gap:18px;margin-top:24px;align-items:center;}
+.tmgn{text-align:center;flex:1;}
+.tmgdiv{width:1px;height:40px;background:var(--bd);}
+
+/* ═══════════════════════════════════════
+   ADMISSION
+═══════════════════════════════════════ */
+.adm-g{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;}
+.adm-steps{display:flex;flex-direction:column;gap:20px;margin-top:26px;}
+.ast{display:flex;gap:15px;align-items:flex-start;}
+.asn{width:44px;height:44px;flex-shrink:0;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;color:#fff;}
+.adm-form{background:var(--card);border:1px solid var(--bd2);border-radius:22px;padding:30px;transition:border .4s,background .4s;}
+.adm-form:hover{border-color:var(--ac1);box-shadow:0 0 40px rgba(var(--ac1-rgb,0,168,107),.1);}
+.fg{margin-bottom:15px;}
+.fl2{font-size:12px;font-weight:700;color:var(--tx2);margin-bottom:6px;display:block;}
+.fi{width:100%;padding:11px 14px;background:var(--bg3);border:1px solid var(--bd);border-radius:11px;color:var(--tx1);font-family:Cairo,sans-serif;font-size:13px;transition:all .3s;outline:none;direction:rtl;}
+.fi:focus{border-color:var(--ac1);background:rgba(var(--ac1-rgb,0,168,107),.06);box-shadow:0 0 0 3px rgba(var(--ac1-rgb,0,168,107),.14);}
+.fi option{background:var(--bg2);color:var(--tx1);}
+.fsub{width:100%;padding:13px;background:linear-gradient(135deg,var(--g3),var(--g1));border:none;border-radius:13px;cursor:pointer;color:#fff;font-family:Cairo,sans-serif;font-size:14px;font-weight:800;transition:all .3s;box-shadow:0 8px 22px var(--glow);display:flex;align-items:center;justify-content:center;gap:8px;}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 14px 36px var(--glow);}
+.adm-imgs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:26px;}
+.adm-imgs div{border-radius:11px;overflow:hidden;border:1px solid var(--bd);}
+.adm-imgs img{width:100%;height:120px;object-fit:cover;display:block;}
+
+/* ═══════════════════════════════════════
+   CTA
+═══════════════════════════════════════ */
+#cta{text-align:center;overflow:hidden;position:relative;}
+.cta-bg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(var(--ac1-rgb,0,168,107),.1),transparent 60%);border-radius:50%;}
+.cta-r{position:absolute;top:50%;left:50%;border:1px dashed rgba(var(--ac1-rgb,0,168,107),.16);border-radius:50%;transform:translate(-50%,-50%);animation:rot 40s linear infinite;}
+.cta-inn{position:relative;z-index:2;max-width:680px;margin:0 auto;}
+.cta-ic{width:74px;height:74px;background:linear-gradient(135deg,var(--g3),var(--g1));border-radius:22px;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;animation:glow-pulse 2.5s ease-in-out infinite;}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px;}
+
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:52px 5% 26px;transition:background .4s,border .4s;}
+.foot-g{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:40px;}
+.foot-p{font-size:13px;line-height:1.82;color:var(--tx3);margin:13px 0 17px;max-width:340px;}
+.soc-row{display:flex;gap:8px;}
+.soc-btn{width:35px;height:35px;border-radius:9px;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;color:var(--tx3);text-decoration:none;transition:all .3s;}
+.soc-btn:hover{border-color:var(--ac1);color:var(--ac2);background:rgba(var(--ac1-rgb,0,168,107),.09);}
+.fcol h4{font-size:14px;font-weight:800;margin-bottom:15px;color:var(--tx1);}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.fcol ul li a{font-size:13px;color:var(--tx3);text-decoration:none;transition:color .3s;}
+.fcol ul li a:hover{color:var(--ac2);}
+.fci{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--tx3);margin-bottom:9px;}
+.fci svg{flex-shrink:0;color:var(--ac1);}
+.foot-bot{border-top:1px solid var(--bd);padding-top:20px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--tx3);flex-wrap:wrap;gap:8px;}
+
+/* ═══════════════════════════════════════
+   TOAST & BTT
+═══════════════════════════════════════ */
+#toast{position:fixed;bottom:20px;left:20px;right:20px;max-width:360px;margin:0 auto;background:var(--bg3);border:1px solid rgba(var(--ac1-rgb,0,168,107),.3);border-radius:16px;padding:15px 17px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 55px rgba(0,0,0,.5);transform:translateY(110px);opacity:0;transition:all .5s cubic-bezier(.4,0,.2,1);z-index:300;}
+#toast.show{transform:translateY(0);opacity:1;}
+.t-ic{width:40px;height:40px;flex-shrink:0;background:linear-gradient(135deg,var(--g3),var(--g1));border-radius:11px;display:flex;align-items:center;justify-content:center;}
+#btt{position:fixed;bottom:20px;right:20px;z-index:150;width:42px;height:42px;background:linear-gradient(135deg,var(--g3),var(--g1));border:none;border-radius:11px;cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px var(--glow);opacity:0;transform:translateY(16px);transition:all .4s;}
+#btt.show{opacity:1;transform:translateY(0);}
+#btt:hover{transform:translateY(-3px);}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media(max-width:1024px){
+  .h-inner,.about-g,.tmg-g,.adm-g{grid-template-columns:1fr;gap:40px;}
+  .feat-g{grid-template-columns:repeat(2,1fr);}
+  .stats-g{grid-template-columns:repeat(2,1fr);}
+  .foot-g{grid-template-columns:1fr;gap:30px;}
+  .fb{display:none;}
+  .gal-g{grid-template-columns:repeat(2,1fr);}
+  .gi.big{grid-column:span 1;}
+  .extras{grid-template-columns:repeat(2,1fr);}
+  #theme-bar{top:auto;bottom:80px;transform:none;}
+}
+@media(max-width:768px){
+  section{padding:62px 5%;}
+  .nlinks,.ncta{display:none;}
+  .ham{display:flex;}
+  .feat-g,.extras{grid-template-columns:1fr;}
+  .vthumbs{grid-template-columns:repeat(4,1fr);}
+  .h-frame img{height:340px;}
+  .gal-g{grid-template-columns:1fr;}
+  .stats-g{grid-template-columns:repeat(2,1fr);}
+  #theme-bar{flex-direction:row;right:auto;left:50%;transform:translateX(-50%);bottom:20px;top:auto;border-radius:16px;border:1px solid var(--bd2);}
+  .tbtn{width:36px;height:36px;}
+  .theme-lbl{right:auto;left:50%;transform:translateX(-50%) translateY(-110%);top:auto;bottom:calc(100% + 6px);}
+}
+</style>
+<script src="images.js" defer></script>
+</head>
+<body data-theme="forest">
+
+<!-- ═══ THEME BAR ═══ -->
+<div id="theme-bar">
+  <button class="tbtn tbtn-forest active" onclick="setTheme('forest')" title="غابات خضراء">
+    <span class="theme-lbl">🌿 الغابة</span>🌿
+  </button>
+  <button class="tbtn tbtn-ocean" onclick="setTheme('ocean')" title="المحيط">
+    <span class="theme-lbl">🌊 المحيط</span>🌊
+  </button>
+  <button class="tbtn tbtn-royal" onclick="setTheme('royal')" title="ملكي">
+    <span class="theme-lbl">👑 الملكي</span>👑
+  </button>
+  <button class="tbtn tbtn-fire" onclick="setTheme('fire')" title="النار">
+    <span class="theme-lbl">🔥 النار</span>🔥
+  </button>
+  <button class="tbtn tbtn-neon" onclick="setTheme('neon')" title="نيون">
+    <span class="theme-lbl">⚡ النيون</span>⚡
+  </button>
+</div>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav">
+  <a href="#" class="logo">
+    <div class="lmark">صغ</div>
+    <div><div class="lt1">مدرسة صناع الغد</div><div class="lt2">للتكنولوجيا التطبيقية</div></div>
+  </a>
+  <div class="nlinks">
+    <a href="#vsec">الفيديو</a>
+    <a href="#about">عن المدرسة</a>
+    <a href="#features">المميزات</a>
+    <a href="#gallery">الصور</a>
+    <a href="#program">البرنامج</a>
+    <a href="#admission">القبول</a>
+  </div>
+  <a href="#admission" class="ncta">قدّم الآن ←</a>
+  <button class="ham" onclick="toggleNav()" id="ham"><span></span><span></span><span></span></button>
+</nav>
+
+<div id="mnav">
+  <a href="#vsec" onclick="closeNav()">الفيديو التعريفي</a>
+  <a href="#about" onclick="closeNav()">عن المدرسة</a>
+  <a href="#features" onclick="closeNav()">المميزات</a>
+  <a href="#gallery" onclick="closeNav()">معرض الصور</a>
+  <a href="#program" onclick="closeNav()">البرنامج</a>
+  <a href="#admission" onclick="closeNav()">القبول</a>
+  <a href="#admission" onclick="closeNav()" style="color:var(--ac2);margin-top:8px">قدّم الآن ←</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="h-bg"></div>
+  <div class="h-grid"></div>
+  <div class="scanline"></div>
+  <div class="h-inner">
+    <div>
+      <div class="h-badge"><span class="dot"></span>بالشراكة الاستراتيجية مع مجموعة TMG طلعت مصطفى</div>
+      <div class="h-eyebrow">Applied Technology School</div>
+      <h1 class="h-title">
+        اصنع<br>
+        <span class="gt-bright">مستقبلك</span><br>
+        <span style="color:var(--tx2);font-size:.65em;font-weight:700;letter-spacing:0">في عالم التنسيق الحدائقي</span>
+      </h1>
+      <p class="h-sub">✦ تخصص Landscape — تصميم وتنسيق المساحات الخضراء</p>
+      <p class="h-desc">انضم لمدرسة صناع الغد وتعلّم فن تحويل المساحات الخاوية إلى جنات خضراء خلّابة — بتدريب ميداني حقيقي وشهادات معتمدة دولياً تضمن لك مستقبلاً مشرقاً</p>
+      <div class="h-btns">
+        <a href="#admission" class="btn-p">🌿 ابدأ رحلتك الآن</a>
+        <a href="#vsec" class="btn-o">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg>
+          شاهد الفيديو
+        </a>
+      </div>
+      <div class="h-stats">
+        <div class="sbox"><div class="snum gt">3</div><div class="slbl">سنوات دراسية</div></div>
+        <div class="sbox"><div class="snum golt">25</div><div class="slbl">طالب/فصل فقط</div></div>
+        <div class="sbox"><div class="snum gt">2</div><div class="slbl">شهادة معتمدة</div></div>
+      </div>
+    </div>
+    <div class="h-img-wrap">
+      <div class="h-frame float">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img1" data-img="__IMG_0" alt="طلاب مدرسة صناع الغد في التدريب الميداني">
+        <div class="h-imgover">
+          <div class="h-card">
+            <div class="h-card-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><div style="font-weight:800;font-size:13px">تدريب ميداني حقيقي</div><div style="font-size:11px;color:rgba(255,255,255,.6)">بمدينتي والرحاب ومدينة نور</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="fb tr float" style="animation-delay:.5s"><div style="font-size:17px;font-weight:900">TMG</div><div style="font-size:10px;opacity:.8">شراكة استراتيجية</div></div>
+      <div class="fb mr float" style="animation-delay:1s">🏆 فرص عمل مضمونة</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq">
+  <div class="mq-t">
+    <span class="mq-i"><span class="mq-d"></span>دبلوم فني تكنولوجي معتمد</span>
+    <span class="mq-i"><span class="mq-d"></span>شهادة اعتماد دولي</span>
+    <span class="mq-i"><span class="mq-d"></span>تدريب ميداني فعلي</span>
+    <span class="mq-i"><span class="mq-d"></span>حوافز مالية 400–500 ج/شهر</span>
+    <span class="mq-i"><span class="mq-d"></span>شراكة TMG Group</span>
+    <span class="mq-i"><span class="mq-d"></span>فرص عمل مضمونة للخريجين</span>
+    <span class="mq-i"><span class="mq-d"></span>زي مدرسي مجاني</span>
+    <span class="mq-i"><span class="mq-d"></span>وجبات وانتقالات مجانية</span>
+    <span class="mq-i"><span class="mq-d"></span>دبلوم فني تكنولوجي معتمد</span>
+    <span class="mq-i"><span class="mq-d"></span>شهادة اعتماد دولي</span>
+    <span class="mq-i"><span class="mq-d"></span>تدريب ميداني فعلي</span>
+    <span class="mq-i"><span class="mq-d"></span>حوافز مالية 400–500 ج/شهر</span>
+    <span class="mq-i"><span class="mq-d"></span>شراكة TMG Group</span>
+    <span class="mq-i"><span class="mq-d"></span>فرص عمل مضمونة للخريجين</span>
+    <span class="mq-i"><span class="mq-d"></span>زي مدرسي مجاني</span>
+    <span class="mq-i"><span class="mq-d"></span>وجبات وانتقالات مجانية</span>
+  </div>
+</div>
+
+<!-- ═══ VIDEO ═══ -->
+<section id="vsec">
+  <div class="si">
+    <div style="text-align:center;margin-bottom:42px">
+      <div class="rv"><span class="sbadge">🎬 الفيديو التعريفي</span></div>
+      <h2 class="stitle rv" style="transition-delay:.1s;margin-top:12px">شاهد حياة <span class="gt">صناع الغد</span></h2>
+      <p class="sdesc rv" style="transition-delay:.15s;max-width:500px;margin-right:auto;margin-left:auto">لحظات حقيقية من التدريب والتعلم والإنجاز — من الفصل إلى مواقع TMG الضخمة</p>
+    </div>
+    <div class="vwrap rv" style="transition-delay:.2s">
+      <div class="vplayer" id="vplayer" onclick="togglePlay()">
+        <canvas id="vcanvas"></canvas>
+        <div class="v-over"></div>
+        <div class="v-cap"><div class="v-cap-t" id="vcapt"></div><div class="v-cap-s" id="vcaps"></div></div>
+        <div class="v-prog"><div class="v-pf" id="vpf"></div></div>
+        <div class="v-ctr" id="vctr">1 / 12</div>
+        <div class="v-wm">🌿 صناع الغد</div>
+        <div class="v-pov" id="vpov"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
+      </div>
+      <div class="vctrl">
+        <button class="vbtn" onclick="togglePlay()" id="vctrlbtn">
+          <svg id="vctrlico" width="16" height="16" viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+        </button>
+        <div class="seek" onclick="seekV(event,this)" id="seekbar">
+          <div class="sf" id="sfill"></div>
+          <div class="sd" id="sdot"></div>
+        </div>
+        <div class="vtime" id="vtime">0:00 / 0:50</div>
+        <button class="vbtn2" onclick="toggleMute()" id="mutebtn">
+          <svg id="muteico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        </button>
+      </div>
+      <div class="vthumbs" id="vthumbs"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" style="background:var(--bg2)">
+  <div class="si">
+    <div class="about-g">
+      <div class="a-imgs rv fl">
+        <div class="a-main"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img9" data-img="__IMG_1" alt="حرم المدرسة والمساحات الخضراء"></div>
+        <div class="a-thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img4" data-img="__IMG_2" alt="المدرسة من الخارج"></div>
+        <div class="a-cert float">
+          <div style="font-size:20px">🏆</div>
+          <div><div style="font-size:12px;font-weight:900;color:#1a1a00">شهادتان</div><div style="font-size:10px;color:rgba(0,0,0,.6)">دبلوم + اعتماد دولي</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="rv"><span class="sbadge">عن المدرسة</span></div>
+        <h2 class="stitle rv" style="transition-delay:.1s;margin-top:12px">نصنع جيلاً من<br><span class="gt">خبراء التنسيق الحدائقي</span></h2>
+        <p class="rv sdesc" style="transition-delay:.15s;margin-top:16px">مدرسة صناع الغد للتكنولوجيا التطبيقية متخصصة في مجال <strong style="color:var(--ac2)">Landscape</strong> تصميم وتنسيق المساحات الخضراء، بالشراكة مع مجموعة <strong style="color:var(--gold2)">TMG طلعت مصطفى</strong> الرائدة في التطوير العقاري.</p>
+        <p class="rv sdesc" style="transition-delay:.2s;margin-top:10px">مدة الدراسة <strong style="color:var(--tx1)">ثلاث سنوات</strong> يحصل بعدها الطالب على <strong style="color:var(--tx1)">الدبلوم الفني التكنولوجي</strong> وشهادة <strong style="color:var(--tx1)">الاعتماد الدولي</strong>.</p>
+        <div class="a-list rv" style="transition-delay:.25s">
+          <div class="a-item"><div class="a-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><span class="sdesc" style="font-size:14px">دراسة تجمع بين النظري والتطبيقي والمهاري</span></div>
+          <div class="a-item"><div class="a-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><span class="sdesc" style="font-size:14px">تدريب ميداني بمدينتي والرحاب ومدينة نور</span></div>
+          <div class="a-item"><div class="a-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><span class="sdesc" style="font-size:14px">إرشاد مهني، تحول رقمي، ريادة أعمال</span></div>
+          <div class="a-item"><div class="a-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><span class="sdesc" style="font-size:14px">فصول مجهزة بأحدث المعدات التعليمية</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FEATURES ═══ -->
+<section id="features">
+  <div class="si">
+    <div style="text-align:center">
+      <div class="rv"><span class="sbadge">🌟 لماذا نحن</span></div>
+      <h2 class="stitle rv" style="transition-delay:.1s;margin-top:12px">مميزات <span class="gt">تجعلنا الأفضل</span></h2>
+      <p class="sdesc rv" style="transition-delay:.15s;max-width:520px;margin-right:auto;margin-left:auto">بيئة تعليمية متكاملة ودعم شامل من أول يوم حتى توقيع عقد العمل</p>
+    </div>
+    <div class="feat-g">
+      <div class="fcard rv" style="transition-delay:.05s">
+        <div class="fic" style="background:linear-gradient(135deg,rgba(0,104,71,.2),rgba(0,168,107,.1))"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--ac2)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="ft">فصول صغيرة متميزة</div>
+        <div class="fd">من 20 إلى 25 طالب فقط بالفصل — اهتمام شخصي وتفاعل مباشر مع كل طالب</div>
+        <div class="fn">01</div>
+      </div>
+      <div class="fcard rv" style="transition-delay:.1s">
+        <div class="fic" style="background:linear-gradient(135deg,rgba(200,168,75,.2),rgba(240,201,110,.1))"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--gold2)" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>
+        <div class="ft">💰 حافز مادي شهري</div>
+        <div class="fd">400 إلى 500 جنيه شهرياً في جيبك طوال سنوات الدراسة الثلاث — تعلّم وكسب في آنٍ واحد!</div>
+        <div class="fn">02</div>
+      </div>
+      <div class="fcard rv" style="transition-delay:.15s">
+        <div class="fic" style="background:linear-gradient(135deg,rgba(139,92,246,.2),rgba(167,139,250,.1))"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg></div>
+        <div class="ft">👔 زي مدرسي مجاني</div>
+        <div class="fd">زي صيفي وشتوي + زي الأمن والسلامة الميداني — كل شيء جاهز لك من أول يوم بلا تكلفة</div>
+        <div class="fn">03</div>
+      </div>
+      <div class="fcard rv" style="transition-delay:.2s">
+        <div class="fic" style="background:linear-gradient(135deg,rgba(245,158,11,.2),rgba(251,191,36,.1))"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg></div>
+        <div class="ft">🍱 تغذية وانتقالات</div>
+        <div class="fd">وجبات مجانية أثناء التدريب الميداني + مواصلات من الباب وإليه — راحتك هي أولويتنا</div>
+        <div class="fn">04</div>
+      </div>
+      <div class="fcard rv" style="transition-delay:.25s">
+        <div class="fic" style="background:linear-gradient(135deg,rgba(0,180,216,.2),rgba(0,212,255,.1))"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+        <div class="ft">💼 توظيف فوري مضمون</div>
+        <div class="fd">توفر المدرسة فرص عمل للخريجين بمجموعة TMG وشركاتها الكبرى — مستقبلك مكفول</div>
+        <div class="fn">05</div>
+      </div>
+      <div class="fcard rv" style="transition-delay:.3s">
+        <div class="fic" style="background:linear-gradient(135deg,rgba(0,168,107,.2),rgba(0,208,132,.1))"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="var(--ac2)" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+        <div class="ft">🎓 شهادات بقيمة دولية</div>
+        <div class="fd">دبلوم فني تكنولوجي + اعتماد دولي عند التخرج — وثيقتان تفتحان لك أبواباً في كل مكان</div>
+        <div class="fn">06</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<section id="stats" style="background:var(--bg2)">
+  <div class="si">
+    <div class="stats-g">
+      <div class="stc rv" style="transition-delay:.05s"><div class="big gt">3</div><div class="lbl">سنوات دراسية متكاملة</div></div>
+      <div class="stc rv" style="transition-delay:.1s"><div class="big golt">2</div><div class="lbl">شهادة معتمدة دولياً</div></div>
+      <div class="stc rv" style="transition-delay:.15s"><div class="big gt">500<span style="font-size:22px">ج</span></div><div class="lbl">حافز مالي شهري أقصى</div></div>
+      <div class="stc rv" style="transition-delay:.2s"><div class="big golt">25</div><div class="lbl">طالب بالفصل الواحد فقط</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section id="gallery">
+  <div class="si">
+    <div style="text-align:center">
+      <div class="rv"><span class="sbadge">📸 بالصور الحقيقية</span></div>
+      <h2 class="stitle rv" style="transition-delay:.1s;margin-top:12px">حياة الطالب في <span class="gt">صناع الغد</span></h2>
+      <p class="sdesc rv" style="transition-delay:.15s;max-width:500px;margin-right:auto;margin-left:auto">صور حقيقية من التدريب الميداني والفصول والأنشطة — شاهد بنفسك!</p>
+    </div>
+    <div class="gal-g">
+      <div class="gi big rv" style="height:295px;transition-delay:.05s"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img5" data-img="__IMG_3" alt="حديقة المدرسة"><div class="g-ov"><div class="g-cap">🌿 حديقة المدرسة — مشروع تنسيق نفذه الطلاب</div></div></div>
+      <div class="gi rv" style="height:295px;transition-delay:.1s"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img8" data-img="__IMG_4" alt="TMG"><div class="g-ov"><div class="g-cap">🏢 مجموعة TMG طلعت مصطفى</div></div></div>
+      <div class="gi rv" style="height:260px;transition-delay:.15s"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img6" data-img="__IMG_5" alt="تدريب ميداني"><div class="g-ov"><div class="g-cap">🌱 تدريب فرش الأرضية الخضراء</div></div></div>
+      <div class="gi rv" style="height:260px;transition-delay:.2s"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img7" data-img="__IMG_6" alt="صيانة"><div class="g-ov"><div class="g-cap">✂️ صيانة المسطحات الخضراء</div></div></div>
+      <div class="gi rv" style="height:260px;transition-delay:.25s"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img12" data-img="__IMG_7" alt="رياضة"><div class="g-ov"><div class="g-cap">⚽ أنشطة رياضية واجتماعية</div></div></div>
+      <div class="gi big rv" style="height:260px;transition-delay:.3s"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img13" data-img="__IMG_8" alt="طلاب"><div class="g-ov"><div class="g-cap">🔍 معرفة مشاكل المسطحات الخضراء ميدانياً</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROGRAM ═══ -->
+<section id="program" style="background:var(--bg2)">
+  <div class="si">
+    <div style="text-align:center">
+      <div class="rv"><span class="sbadge">📚 البرنامج الدراسي</span></div>
+      <h2 class="stitle rv" style="transition-delay:.1s;margin-top:12px">رحلة <span class="gt">ثلاث سنوات</span> نحو الاحتراف</h2>
+      <p class="sdesc rv" style="transition-delay:.15s;max-width:520px;margin-right:auto;margin-left:auto">من الأساسيات إلى الاحتراف — منهج شامل يُعدّك لسوق العمل الحقيقي</p>
+    </div>
+    <div class="prog-tl">
+      <div class="pi rv fr" style="transition-delay:.1s">
+        <div class="pleft"><div class="pnum" style="background:linear-gradient(135deg,var(--g3),var(--g1))">١</div><div class="pline"></div></div>
+        <div class="pcont"><div class="ptitle">السنة الأولى — بناء الأساس</div><div class="pdesc">تعلّم أسرار النباتات والتربة وأدوات التصميم الفني — رحلتك تبدأ هنا بأقوى أساس علمي</div><div class="ptags"><span class="ptag">أساسيات التصميم</span><span class="ptag">علم النباتات</span><span class="ptag">الرسم الفني</span><span class="ptag">مواد ثقافية</span></div></div>
+      </div>
+      <div class="pi rv fr" style="transition-delay:.2s">
+        <div class="pleft"><div class="pnum" style="background:linear-gradient(135deg,#004d99,var(--g1))">٢</div><div class="pline"></div></div>
+        <div class="pcont"><div class="ptitle">السنة الثانية — التطبيق الحقيقي</div><div class="pdesc">التصميم المتقدم وأنظمة الري وأول خطوة في مواقع TMG الحقيقية — هنا تتحول من طالب إلى محترف</div><div class="ptags"><span class="ptag">تصميم متقدم</span><span class="ptag">أنظمة الري</span><span class="ptag">تدريب ميداني</span><span class="ptag">ريادة أعمال</span></div></div>
+      </div>
+      <div class="pi rv fr" style="transition-delay:.3s">
+        <div class="pleft"><div class="pnum" style="background:linear-gradient(135deg,var(--g3),var(--gold))">٣</div></div>
+        <div class="pcont"><div class="ptitle">السنة الثالثة — التأهيل الكامل</div><div class="pdesc">إدارة مشاريع كاملة، تحول رقمي، إرشاد مهني، ومشروع تخرج حقيقي — تخرج محترفاً يتنافس على أعلى مستوى</div><div class="ptags"><span class="ptag">إدارة مشاريع</span><span class="ptag">تحول رقمي</span><span class="ptag">إرشاد مهني</span><span class="ptag">مشروع تخرج</span></div></div>
+      </div>
+    </div>
+    <div class="extras rv" style="transition-delay:.1s">
+      <div class="ec"><div style="font-size:28px;margin-bottom:8px">🧭</div><div style="font-weight:800;font-size:13px;color:var(--tx1)">الإرشاد المهني</div><div style="font-size:11px;color:var(--tx3);margin-top:3px">توجيه نحو المسار الأمثل</div></div>
+      <div class="ec"><div style="font-size:28px;margin-bottom:8px">💻</div><div style="font-weight:800;font-size:13px;color:var(--tx1)">التحول الرقمي</div><div style="font-size:11px;color:var(--tx3);margin-top:3px">أدوات وتقنيات العصر</div></div>
+      <div class="ec"><div style="font-size:28px;margin-bottom:8px">🚀</div><div style="font-weight:800;font-size:13px;color:var(--tx1)">ريادة الأعمال</div><div style="font-size:11px;color:var(--tx3);margin-top:3px">ابدأ مشروعك الخاص</div></div>
+      <div class="ec"><div style="font-size:28px;margin-bottom:8px">👑</div><div style="font-weight:800;font-size:13px;color:var(--tx1)">المهارات القيادية</div><div style="font-size:11px;color:var(--tx3);margin-top:3px">قيادة وعمل جماعي</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TMG ═══ -->
+<section id="tmg">
+  <div class="si">
+    <div class="tmg-g">
+      <div class="rv fl">
+        <span class="sbadge">🤝 شريكنا الاستراتيجي</span>
+        <h2 class="stitle" style="margin-top:12px">مجموعة <span class="golt">TMG</span><br>طلعت مصطفى</h2>
+        <p class="sdesc" style="margin-top:17px">الشراكة مع مجموعة طلعت مصطفى — إحدى أكبر وأعرق شركات التطوير العقاري في مصر والشرق الأوسط — تعني أن طلابنا يتدربون في مشاريع عملاقة حقيقية، ويحظون بأولوية التوظيف بعد التخرج مباشرةً.</p>
+        <div class="tmg-nums">
+          <div class="tmgn"><div style="font-size:26px;font-weight:900" class="golt">40+</div><div style="font-size:11px;color:var(--tx3)">سنة خبرة</div></div>
+          <div class="tmgdiv"></div>
+          <div class="tmgn"><div style="font-size:26px;font-weight:900" class="gt">3</div><div style="font-size:11px;color:var(--tx3)">مدن عملاقة</div></div>
+          <div class="tmgdiv"></div>
+          <div class="tmgn"><div style="font-size:26px;font-weight:900" class="golt">1M+</div><div style="font-size:11px;color:var(--tx3)">م² مساحات خضراء</div></div>
+        </div>
+      </div>
+      <div class="rv fr">
+        <div class="tmg-img"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img8" data-img="__IMG_4" alt="TMG Group"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ADMISSION ═══ -->
+<section id="admission" style="background:var(--bg2)">
+  <div class="si">
+    <div class="adm-g">
+      <div>
+        <div class="rv"><span class="sbadge">📋 شروط القبول</span></div>
+        <h2 class="stitle rv" style="transition-delay:.1s;margin-top:12px">خطوات <span class="gt">الالتحاق</span><br>بمدرسة المستقبل</h2>
+        <p class="sdesc rv" style="transition-delay:.15s;margin-top:13px">الطلاب الحاصلون على الشهادة الإعدادية بمجموع <strong style="color:var(--ac2)">200 درجة فأعلى</strong> — بعد اجتياز الاختبار الإلكتروني والمقابلة الشخصية</p>
+        <div class="adm-steps rv" style="transition-delay:.2s">
+          <div class="ast"><div class="asn" style="background:linear-gradient(135deg,var(--g3),var(--g1))">١</div><div><div style="font-weight:800;font-size:15px;margin-bottom:3px;color:var(--tx1)">الشهادة الإعدادية</div><div class="sdesc" style="font-size:13px">الحصول على مجموع 200 درجة فأكثر</div></div></div>
+          <div class="ast"><div class="asn" style="background:linear-gradient(135deg,#004d99,var(--g1))">٢</div><div><div style="font-weight:800;font-size:15px;margin-bottom:3px;color:var(--tx1)">الاختبار الإلكتروني</div><div class="sdesc" style="font-size:13px">اجتياز اختبار يقيس المهارات والقدرات الأساسية</div></div></div>
+          <div class="ast"><div class="asn" style="background:linear-gradient(135deg,var(--g3),var(--gold))">٣</div><div><div style="font-weight:800;font-size:15px;margin-bottom:3px;color:var(--tx1)">المقابلة الشخصية</div><div class="sdesc" style="font-size:13px">مقابلة لقياس الشغف والالتزام والاستعداد</div></div></div>
+        </div>
+        <div class="adm-imgs rv" style="transition-delay:.3s">
+          <div><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img10" data-img="__IMG_9" alt="اجتماع TMG"></div>
+          <div><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect width='100%25' height='100%25' fill='%230a1a0d'/%3E%3Ctext x='50%25' y='50%25' fill='%2300a86b' font-size='20' text-anchor='middle' font-family='Cairo,sans-serif'%3E🌿%3C/text%3E%3C/svg%3E" data-key="img11" data-img="__IMG_10" alt="مشتل نباتات"></div>
+        </div>
+      </div>
+      <div class="rv fl" style="transition-delay:.1s">
+        <div class="adm-form">
+          <div style="font-size:21px;font-weight:900;margin-bottom:4px;color:var(--tx1)">قدّم الآن مجاناً 🌿</div>
+          <div style="font-size:12px;color:var(--tx3);margin-bottom:22px">سيتواصل معك فريقنا خلال 24 ساعة</div>
+          <form onsubmit="submitForm(event)">
+            <div class="fg"><label class="fl2">اسم الطالب رباعي</label><input type="text" required placeholder="أدخل الاسم الرباعي كاملاً" class="fi" id="fname"></div>
+            <div class="fg"><label class="fl2">رقم الهاتف</label><input type="tel" required placeholder="01xxxxxxxxx" class="fi"></div>
+            <div class="fg"><label class="fl2">مجموع الإعدادية</label><input type="number" required min="200" max="300" placeholder="200 درجة أو أكثر" class="fi"></div>
+            <div class="fg"><label class="fl2">المحافظة</label><select required class="fi"><option value="" disabled selected>اختر المحافظة</option><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>القليوبية</option><option>محافظة أخرى</option></select></div>
+            <button type="submit" class="fsub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2" fill="white" stroke="none"/></svg>
+              إرسال الطلب الآن
+            </button>
+            <p style="text-align:center;font-size:11px;color:var(--tx3);margin-top:11px">🔒 التقديم مجاني 100% — لن يُحمَّل عليك أي رسوم</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-r" style="width:280px;height:280px"></div>
+  <div class="cta-r" style="width:520px;height:520px;animation-direction:reverse;opacity:.5"></div>
+  <div class="cta-r" style="width:760px;height:760px;opacity:.25"></div>
+  <div class="si" style="position:relative;z-index:2">
+    <div class="cta-inn">
+      <div class="cta-ic rv fs float"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div class="rv" style="transition-delay:.08s"><span class="sbadge">⏰ المقاعد محدودة</span></div>
+      <h2 class="stitle rv" style="transition-delay:.15s;margin-top:14px;font-size:clamp(30px,5vw,58px)">
+        مستقبلك الأخضر<br>
+        <span class="gt-bright">ينتظرك الآن!</span>
+      </h2>
+      <p class="sdesc rv" style="transition-delay:.22s;max-width:560px;margin:16px auto 0;font-size:17px">
+        لا تضيع فرصة العمر — 25 مقعداً فقط بالفصل والتقديم يُغلق قريباً.<br>
+        <strong style="color:var(--ac2)">سجّل الآن وابدأ رحلتك نحو الاحتراف!</strong>
+      </p>
+      <div class="cta-btns rv" style="transition-delay:.3s">
+        <a href="#admission" class="btn-p" style="font-size:15px;padding:15px 36px">🌿 قدّم مجاناً الآن ←</a>
+        <a href="tel:01000000000" class="btn-o" style="font-size:15px;padding:15px 28px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 1.22 2 2 0 014 .04h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.23-1.23a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          اتصل بنا
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer id="contact">
+  <div style="max-width:1280px;margin:0 auto">
+    <div class="foot-g">
+      <div>
+        <div class="logo"><div class="lmark">صغ</div><div><div class="lt1">مدرسة صناع الغد</div><div class="lt2">للتكنولوجيا التطبيقية</div></div></div>
+        <p class="foot-p">مدرسة متخصصة في تخصص Landscape بالشراكة مع مجموعة TMG طلعت مصطفى، تُعدّ كوادر فنية متميزة في تصميم وتنسيق المساحات الخضراء والمناظر الطبيعية.</p>
+        <div class="soc-row">
+          <a href="#" class="soc-btn"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="#" class="soc-btn"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg></a>
+          <a href="#" class="soc-btn"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#about">عن المدرسة</a></li>
+          <li><a href="#features">المميزات والمزايا</a></li>
+          <li><a href="#gallery">معرض الصور</a></li>
+          <li><a href="#program">البرنامج الدراسي</a></li>
+          <li><a href="#admission">شروط القبول</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>تواصل معنا</h4>
+        <div class="fci"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 1.22 2 2 0 014 .04h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.23-1.23a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>01000000000</div>
+        <div class="fci"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>info@sunaalghad.edu</div>
+        <div class="fci"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>مصر — القاهرة</div>
+        <div class="fci"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>الأحد–الخميس: 8ص–4م</div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2025 مدرسة صناع الغد للتكنولوجيا التطبيقية. جميع الحقوق محفوظة.</span>
+      <span>بالشراكة مع <strong style="color:var(--gold2)">TMG Group</strong></span>
+    </div>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div id="toast">
+  <div class="t-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+  <div><div id="tt" style="font-weight:800;font-size:14px;color:var(--tx1)"></div><div id="tm" style="font-size:12px;color:var(--tx3);margin-top:2px"></div></div>
+</div>
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>
+/* ═══ THEME SYSTEM ═══ */
+const THEMES = {
+  forest: { bg1:'#050e07',bg2:'#0a1a0d',bg3:'#0f2614',ac1:'#00a86b',ac2:'#00d084',g1:'#00a86b',g2:'#00d084',g3:'#006847',gold:'#c8a84b',gold2:'#f0c96e' },
+  ocean:  { bg1:'#020c18',bg2:'#041628',bg3:'#061e35',ac1:'#0ea5e9',ac2:'#38bdf8',g1:'#0ea5e9',g2:'#38bdf8',g3:'#0369a1',gold:'#f59e0b',gold2:'#fbbf24' },
+  royal:  { bg1:'#0d0718',bg2:'#130a25',bg3:'#1a0d32',ac1:'#8b5cf6',ac2:'#a78bfa',g1:'#8b5cf6',g2:'#a78bfa',g3:'#6d28d9',gold:'#f59e0b',gold2:'#fbbf24' },
+  fire:   { bg1:'#120500',bg2:'#1e0800',bg3:'#2a0c00',ac1:'#f97316',ac2:'#fb923c',g1:'#f97316',g2:'#fb923c',g3:'#c2410c',gold:'#eab308',gold2:'#facc15' },
+  neon:   { bg1:'#000000',bg2:'#050505',bg3:'#080808',ac1:'#39ff14',ac2:'#80ff50',g1:'#39ff14',g2:'#80ff50',g3:'#1a8c00',gold:'#ff00ff',gold2:'#ff66ff' },
+};
+
+function hexToRgb(hex){
+  const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16);
+  return r+','+g+','+b;
+}
+
+function setTheme(name){
+  const t=THEMES[name];
+  const r=document.documentElement.style;
+  r.setProperty('--bg1',t.bg1); r.setProperty('--bg2',t.bg2); r.setProperty('--bg3',t.bg3);
+  r.setProperty('--ac1',t.ac1); r.setProperty('--ac2',t.ac2);
+  r.setProperty('--g1',t.g1); r.setProperty('--g2',t.g2); r.setProperty('--g3',t.g3);
+  r.setProperty('--gold',t.gold); r.setProperty('--gold2',t.gold2);
+  r.setProperty('--glow','rgba('+hexToRgb(t.ac1)+',.35)');
+  r.setProperty('--glow2','rgba('+hexToRgb(t.gold)+',.2)');
+  r.setProperty('--card','rgba('+hexToRgb(t.ac1)+',.03)');
+  r.setProperty('--bd','rgba('+hexToRgb(t.ac1)+',.08)');
+  r.setProperty('--bd2','rgba('+hexToRgb(t.ac1)+',.14)');
+  document.querySelectorAll('.tbtn').forEach(b=>b.classList.remove('active'));
+  document.querySelector('.tbtn-'+name)?.classList.add('active');
+  localStorage.setItem('theme',name);
+}
+setTheme(localStorage.getItem('theme')||'forest');
+
+/* ═══ NAV ═══ */
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('sc',scrollY>50);
+  document.getElementById('btt').classList.toggle('show',scrollY>380);
+  reveal();
+},{passive:true});
+function toggleNav(){document.getElementById('mnav').classList.toggle('open');document.body.style.overflow=document.getElementById('mnav').classList.contains('open')?'hidden':'';}
+function closeNav(){document.getElementById('mnav').classList.remove('open');document.body.style.overflow='';}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();window.scrollTo({top:t.offsetTop-66,behavior:'smooth'});}}));
+
+/* ═══ REVEAL ═══ */
+function reveal(){document.querySelectorAll('.rv:not(.on)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.87)el.classList.add('on');});}
+reveal();
+
+/* ═══ FORM ═══ */
+function submitForm(e){
+  e.preventDefault();
+  const name=document.getElementById('fname').value;
+  document.getElementById('tt').textContent='تم إرسال طلبك بنجاح! 🎉';
+  document.getElementById('tm').textContent='شكراً '+name+'، سنتواصل معك خلال 24 ساعة';
+  const t=document.getElementById('toast');t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),5500);
+  e.target.reset();
+}
+
+/* ═══ VIDEO PLAYER ═══ */
+const SLIDES=[];
+const DUR=4200;
+let cur=0,playing=true,tmr=null,elapsed=0,muted=false;
+let prevImg=null,trans=0,startT=null,ptmr=null;
+
+const canvas=document.getElementById('vcanvas');
+const ctx=canvas.getContext('2d');
+window.__vImgs=[];const imgs=window.__vImgs;let loaded=0;
+// Video starts AFTER images.js loads (called from images.js onload)
+window.__videoInit = function(slidesData) {
+  // Reset
+  imgs.length = 0; loaded = 0;
+  while(SLIDES.length) SLIDES.pop();
+  slidesData.forEach(s => SLIDES.push(s));
+  // Load images
+  SLIDES.forEach(function(s,i){
+    var img = new Image();
+    img.onload = function(){ loaded++; if(loaded===SLIDES.length) startVideo(); };
+    img.src = s.src;
+    imgs.push(img);
+  });
+};
+window.__initVideo = function() {
+  if(!window.__SLIDES_DATA) return;
+  // Rebuild SLIDES from loaded data
+  while(SLIDES.length) SLIDES.pop();
+  window.__SLIDES_DATA.forEach(s => SLIDES.push(s));
+  imgs.length = 0; loaded = 0;
+  SLIDES.forEach((s,i)=>{
+    const img=new Image();
+    img.onload=()=>{loaded++;if(loaded===SLIDES.length)startVideo();};
+    img.src=s.src;
+    imgs.push(img);
+  });
+};
+
+function resizeC(){const r=canvas.parentElement.getBoundingClientRect();canvas.width=r.width||900;canvas.height=Math.round(canvas.width*9/16);}
+
+function drawF(){
+  resizeC();const W=canvas.width,H=canvas.height;ctx.clearRect(0,0,W,H);
+  const now=performance.now();if(startT===null)startT=now;
+  const dt=(now-startT)/DUR;const sc=1.06+0.04*Math.sin(dt*Math.PI);
+  function drawI(img,alpha){
+    if(!img||!img.naturalWidth)return;
+    ctx.save();ctx.globalAlpha=alpha;
+    const iw=img.naturalWidth,ih=img.naturalHeight;
+    const s=Math.max(W/iw,H/ih)*sc;
+    const ox=(W-iw*s)/2+W*0.014*Math.sin(dt*Math.PI*2);
+    const oy=(H-ih*s)/2+H*0.009*Math.cos(dt*Math.PI*1.5);
+    ctx.drawImage(img,ox,oy,iw*s,ih*s);ctx.restore();
+  }
+  if(trans>0){if(prevImg)drawI(prevImg,Math.max(0,1-trans*2.5));drawI(imgs[cur],Math.min(1,trans*2.5));trans+=0.03;if(trans>=1)trans=0;}
+  else drawI(imgs[cur],1);
+  const vig=ctx.createRadialGradient(W/2,H/2,H*.28,W/2,H/2,H*.85);
+  vig.addColorStop(0,'rgba(0,0,0,0)');vig.addColorStop(1,'rgba(0,0,0,.42)');
+  ctx.fillStyle=vig;ctx.fillRect(0,0,W,H);
+  requestAnimationFrame(drawF);
+}
+
+function updateCap(){
+  document.getElementById('vcapt').textContent=SLIDES[cur].title;
+  document.getElementById('vcaps').textContent=SLIDES[cur].sub;
+  document.getElementById('vctr').textContent=(cur+1)+' / '+SLIDES.length;
+}
+
+function runProg(){
+  if(!playing)return;
+  const now=Date.now();
+  const total=(cur/SLIDES.length+((now-elapsed)/DUR)/SLIDES.length)*100;
+  const p=Math.min(total,100);
+  document.getElementById('vpf').style.width=p+'%';
+  document.getElementById('sfill').style.width=p+'%';
+  document.getElementById('sdot').style.left=p+'%';
+  const ts=Math.floor((cur*DUR+(now-elapsed))/1000);
+  const td=Math.floor(SLIDES.length*DUR/1000);
+  document.getElementById('vtime').textContent=fmt(ts)+' / '+fmt(td);
+  ptmr=setTimeout(runProg,120);
+}
+function fmt(s){const m=Math.floor(s/60);return m+':'+String(s%60).padStart(2,'0');}
+
+function nextSlide(){prevImg=imgs[cur];trans=0.01;cur=(cur+1)%SLIDES.length;startT=null;updateCap();updateThumbs();if(playing){elapsed=Date.now();tmr=setTimeout(nextSlide,DUR);}}
+
+function goTo(i){clearTimeout(tmr);clearTimeout(ptmr);prevImg=imgs[cur];trans=0.01;cur=i;startT=null;elapsed=Date.now();updateCap();updateThumbs();if(playing){tmr=setTimeout(nextSlide,DUR);runProg();}}
+
+function updateThumbs(){document.querySelectorAll('.vth').forEach((t,i)=>t.classList.toggle('on',i===cur));}
+
+function togglePlay(){
+  playing=!playing;
+  const p='<polygon points="5,3 19,12 5,21"/>',pa='<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>';
+  document.getElementById('vctrlico').innerHTML=playing?pa:p;
+  document.getElementById('vpov').style.opacity=playing?'0':'1';
+  if(playing){elapsed=Date.now();tmr=setTimeout(nextSlide,DUR);runProg();}
+  else{clearTimeout(tmr);clearTimeout(ptmr);}
+}
+
+function toggleMute(){
+  muted=!muted;
+  const on='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>';
+  const off='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
+  document.getElementById('muteico').innerHTML=muted?off:on;
+  document.getElementById('mutebtn').style.borderColor=muted?'rgba(255,80,80,.4)':'var(--bd)';
+}
+
+function seekV(e,bar){const r=bar.getBoundingClientRect();const p=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));goTo(Math.min(Math.floor(p*SLIDES.length),SLIDES.length-1));}
+
+function buildThumbs(){
+  const tc=document.getElementById('vthumbs');tc.innerHTML='';
+  SLIDES.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='vth'+(i===0?' on':'');
+    d.innerHTML='<img src="'+s.src+'" loading="lazy">';d.onclick=()=>goTo(i);tc.appendChild(d);
+  });
+}
+
+function startVideo(){buildThumbs();updateCap();resizeC();elapsed=Date.now();drawF();tmr=setTimeout(nextSlide,DUR);runProg();}
+window.addEventListener('resize',resizeC);
+</script>
+
+
+</body>
+</html>
